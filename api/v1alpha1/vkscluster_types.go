@@ -91,6 +91,11 @@ type VKSClusterSpec struct {
 
 	// Workers are VirtFoundry Instances that join the tenant cluster.
 	Workers VKSWorkersSpec `json:"workers"`
+
+	// Tags are free-form user labels persisted on the VKSCluster and returned
+	// unchanged by the REST API and UI.
+	// +optional
+	Tags []string `json:"tags,omitempty"`
 }
 
 // VKSClusterPhase is a coarse status for UI/CLI.
