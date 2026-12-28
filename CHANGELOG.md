@@ -6,6 +6,10 @@ Format based on [Keep a Changelog](https://keepachangelog.com/). Versioning alig
 
 ## [Unreleased]
 
+### Added
+
+- `spec.tags` on `VKSCluster`: free-form user labels, stored and returned unchanged.
+
 ## [0.13.0] - 2026-11-13
 
 ### Fixed
